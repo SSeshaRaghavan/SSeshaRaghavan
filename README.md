@@ -15,7 +15,7 @@
 <br/>
 
 ![Location](https://img.shields.io/badge/Chennai%2C%20India-0D1117?style=for-the-badge&logo=googlemaps&logoColor=FF4757&labelColor=0D1117&color=30363D)
-![Class](https://img.shields.io/badge/B.E.%20CSE%20%C2%B7%20Class%20of%202028-0D1117?style=for-the-badge&logo=graduationcap&logoColor=FF4757&labelColor=0D1117&color=30363D)
+![Class](https://img.shields.io/badge/B.E.%20CSE%20%C2%B7%20Class%20of%202028-0D1117?style=for-the-badge&logoColor=FF4757&labelColor=0D1117&color=30363D)
 ![German](https://img.shields.io/badge/German-Learning%20A1-0D1117?style=for-the-badge&logo=googletranslate&logoColor=FF4757&labelColor=0D1117&color=30363D)
 
 </div>
@@ -64,8 +64,8 @@ Right now I'm sharpening my algorithmic problem-solving and preparing for **inte
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=FF4757)
 ![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=FF4757)
 ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=FF4757)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=FF4757)
-![VHDL](https://img.shields.io/badge/VHDL-0D1117?style=for-the-badge&logo=chip&logoColor=FF4757)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css&logoColor=FF4757)
+![VHDL](https://img.shields.io/badge/VHDL-0D1117?style=for-the-badge&logoColor=FF4757)
 
 **Frameworks &amp; Libraries**
 
@@ -77,10 +77,7 @@ Right now I'm sharpening my algorithmic problem-solving and preparing for **inte
 **Databases &amp; Tools**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=FF4757)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FF4757)
 ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF4757)
-![VS Code](https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=FF4757)
-![UiPath](https://img.shields.io/badge/UiPath-0D1117?style=for-the-badge&logo=uipath&logoColor=FF4757)
 
 </div>
 
@@ -91,7 +88,7 @@ Right now I'm sharpening my algorithmic problem-solving and preparing for **inte
 | | |
 |---|---|
 | 🧠 **Learning** | Advanced Data Structures &amp; Algorithms |
-| 🇩🇪 **Language** | German, working toward A1 |
+| 💬 **Language** | German, working toward A1 |
 | 🤖 **Exploring** | Foundational robotics systems |
 | 🎯 **Aiming for** | Graduate studies in humanoid &amp; medical robotics |
 
@@ -112,7 +109,7 @@ Right now I'm sharpening my algorithmic problem-solving and preparing for **inte
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SSeshaRaghavan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4757&icon_color=FF4757&text_color=C9D1D9&ring_color=FF4757&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SSeshaRaghavan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4757&icon_color=FF4757&text_color=C9D1D9&ring_color=FF4757" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SSeshaRaghavan&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4757&text_color=C9D1D9&langs_count=6" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=SSeshaRaghavan&hide_border=true&background=0D1117&ring=FF4757&fire=FF4757&currStreakLabel=FF4757&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" />
@@ -127,7 +124,7 @@ Right now I'm sharpening my algorithmic problem-solving and preparing for **inte
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/s-sesha-raghavan"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FF4757" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/s-sesha-raghavan"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:ssesharaghavan@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF4757" alt="Email" /></a>
 <a href="https://github.com/SSeshaRaghavan?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=FF4757" alt="Repositories" /></a>
 
